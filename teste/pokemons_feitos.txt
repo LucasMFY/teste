@@ -384,7 +384,7 @@ Garchomp @ Focus Sash
 Ability: Rough Skin  
 EVs: 252 Atk / 4 Def / 252 Spe  
 Jolly Nature  
-- Stealth Rock  
+- Stone Edge  
 - Outrage  
 - Earthquake  
 - Swords Dance  
@@ -393,7 +393,7 @@ Garchomp @ Yache Berry
 Ability: Rough Skin  
 EVs: 252 Atk / 4 Def / 252 Spe  
 Jolly Nature  
-- Stealth Rock  
+- Stone Edge  
 - Outrage  
 - Earthquake  
 - Swords Dance  
@@ -1621,7 +1621,7 @@ Rhyperior @ Leftovers
 Ability: Solid Rock  
 EVs: 248 HP / 16 Atk / 244 SpD  
 Adamant Nature  
-- Stealth Rock  
+- Avalanche  
 - Earthquake  
 - Rock Blast  
 - Dragon Tail  
