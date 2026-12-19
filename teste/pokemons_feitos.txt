@@ -445,7 +445,7 @@ Timid Nature
 - Focus Blast  
 
 Gengar @ Leftovers  
-Ability: Cursed Body  
+Ability: Levitate  
 EVs: 4 HP / 252 SpA / 252 Spe  
 Timid Nature  
 - Substitute  
@@ -454,7 +454,7 @@ Timid Nature
 - Focus Blast  
 
 Gengar @ Choice Scarf  
-Ability: Cursed Body  
+Ability: Levitate  
 EVs: 4 HP / 252 SpA / 252 Spe  
 Timid Nature  
 - Shadow Ball  
@@ -463,7 +463,7 @@ Timid Nature
 - Hidden Power [Fire]  
 
 Gengar @ Life Orb  
-Ability: Cursed Body  
+Ability: Levitate  
 EVs: 4 HP / 252 SpA / 252 Spe  
 Timid Nature  
 - Shadow Ball  
@@ -580,7 +580,7 @@ Adamant Nature
 - Bounce  
 
 Hippowdon @ Leftovers  
-Ability: Sand Stream  
+Ability: Sand Force  
 EVs: 252 HP / 12 Def / 244 SpD  
 Careful Nature  
 - Slack Off  
@@ -961,7 +961,7 @@ Ability: Sturdy
 EVs: 252 HP / 4 Def / 252 SpD  
 Careful Nature  
 - Roost  
-- Spikes  
+- Toxic  
 - Whirlwind  
 - Brave Bird  
 
@@ -1034,7 +1034,7 @@ IVs: 0 Atk
 - Protect  
 
 Tyranitar @ Chople Berry  
-Ability: Sand Stream  
+Ability: Unnerve  
 EVs: 248 HP / 88 Atk / 172 SpD  
 Adamant Nature  
 - Crunch  
